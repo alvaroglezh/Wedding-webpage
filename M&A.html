@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boda de Marta & Álvaro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            /* MODIFICACIÓN: Paleta de colores más suave y fuente principal Lato */
+            font-family: 'Lato', sans-serif;
+            background-color: #fdfaf6; /* Un blanco roto cálido */
+            /* MODIFICACIÓN: Sutil imagen de fondo para dar textura */
+            background-image: url('https://www.transparenttextures.com/patterns/subtle-white-feathers.png');
+            margin: 0;
+            text-align: center;
+            color: #5d4037; /* Marrón oscuro para el texto */
+        }
+        header {
+            /* MODIFICACIÓN: Color de fondo más suave y elegante */
+            background-color: #8c5b4f; /* Un tono burdeos/marrón */
+            color: #fff;
+            padding: 40px 20px;
+            position: relative;
+        }
+        h1, h2 {
+            /* MODIFICACIÓN: Usando la fuente Playfair Display para los títulos */
+            font-family: 'Playfair Display', serif;
+        }
+        h1 {
+            font-size: 3.5em;
+            margin: 10px 0 0 0;
+            font-weight: 700;
+        }
+        .logo {
+            font-size: 2.5em;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+        .decoracion {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 2.5em;
+            opacity: 0.8;
+        }
+        .countdown {
+            font-size: 1.8em;
+            margin: 30px 0;
+            color: #8c5b4f;
+            font-weight: 700;
+        }
+        .section-box {
+            /* MODIFICACIÓN: Clase unificada para los contenedores de contenido */
+            background: rgba(255, 255, 255, 0.95);
+            border: 1px solid #d7ccc8;
+            padding: 25px;
+            margin: 25px auto;
+            width: 90%;
+            max-width: 550px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        h2 {
+            font-size: 2.2em;
+            color: #8c5b4f;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #8c5b4f;
+            padding: 12px 25px;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #fff;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+        .btn:hover {
+            background-color: #5d4037;
+            transform: translateY(-2px);
+        }
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            background: #8c5b4f;
+            color: #fdfaf6;
+        }
+        form input {
+            width: calc(100% - 22px); /* Ajuste para el padding */
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #d7ccc8;
+            border-radius: 8px;
+            font-family: 'Lato', sans-serif;
+        }
+        form input:focus {
+            outline: none;
+            border-color: #8c5b4f;
+            box-shadow: 0 0 5px rgba(140, 91, 79, 0.5);
+        }
+        /* NUEVO: Estilos para la galería de fotos */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .galeria img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">M & A</div>
+        <div class="decoracion">🌿</div>
+        <h1>Marta & Álvaro</h1>
+        <p>05 de Septiembre de 2026, 17:00h - Jardines de Franchy</p>
+    </header>
+
+    <div class="countdown" id="countdown"></div>
+
+    <section class="section-box">
+        <h2>Nuestra Historia</h2>
+        <p>Estamos muy emocionados de compartir este día tan especial con todos vosotros. ¡Comienza la cuenta atrás para el día que uniremos nuestras vidas para siempre!</p>
+        <div class="galeria">
+             <img src="https://via.placeholder.com/150" alt="Recuerdo de Marta y Álvaro 1">
+            <img src="https://via.placeholder.com/150" alt="Recuerdo de Marta y Álvaro 2">
+            <img src="https://via.placeholder.com/150" alt="Recuerdo de Marta y Álvaro 3">
+        </div>
+    </section>
+
+    <section class="section-box">
+        <h2>Detalles del Evento</h2>
+        <p>💌 ¡Guarda la fecha para no olvidarte!:</p>
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+de+Marta+y+Alvaro&dates=20260905T160000Z/20260905T230000Z&details=Nos+casamos+en+los+Jardines+de+Franchy%2C+La+Orotava&location=Jardines+de+Franchy" class="btn" target="_blank">Añadir al Calendario</a>
+        
+        <h3>📍 Ubicación</h3>
+        <p>Jardines de Franchy, La Orotava</p>
+        <a href="https://www.google.com/maps/place/Franchy+Gardens/@28.3914528,-16.526924,162m/data=!3m1!1e3!4m6!3m5!1s0xc402aadb3a1ac89:0xa0d1c209d4223455!8m2!3d28.3915953!4d-16.5268148!16s%2Fg%2F11xj28cwz?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn">Abrir en Google Maps</a>
+    </section>
+
+    <section class="section-box">
+        <h2>Confirmación (RSVP)</h2>
+        <p>Por favor, confirma tu asistencia antes del 1 de Junio de 2026.</p>
+        <form action="https://formspree.io/f/xanbvooa" method="POST">
+            <input type="text" name="nombre" placeholder="Nombre y Apellido" required />
+            <input type="Alergías/preferencias(vegetariano,celíaco,vegano)" name="Alergías" placeholder="Alergías/preferencias(vegetariano,celíaco,vegano)" required />
+            <input type="Comentarios" name="comentarios" placeholder="Comentarios" required />
+            <button type="submit" class="btn">Confirmar Asistencia</button>
+        </form>
+    </section>
+    
+   <section class="section-box">
+        <h2>Mesa de Regalos</h2>
+        <p>Vuestra presencia es nuestro mayor regalo. Pero si deseáis tener un detalle con nosotros, podéis contribuir a nuestra luna de miel. ♥️</p>
+        <p>ESXX XXXX XXXX XXXX XXXX XXXX</p>
+    </section>
+
+    <footer>
+        <p>¡Nos vemos en la boda!</p>
+        <p>Con mucho amor, Marta & Álvaro</p>
+    </footer>
+
+    <script>
+        const countdownEl = document.getElementById('countdown');
+        const bodaFecha = new Date('Sep 5, 2026 17:00:00').getTime();
+
+        const interval = setInterval(function () {
+            const ahora = new Date().getTime();
+            const distancia = bodaFecha - ahora;
+
+            // MODIFICACIÓN: Añadida lógica para cuando la cuenta atrás termina
+            if (distancia < 0) {
+                clearInterval(interval);
+                countdownEl.innerHTML = "¡El gran día ha llegado! 🎉";
+                return;
+            }
+
+            const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+            const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+            const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+            countdownEl.innerHTML = `${dias}d ${horas}h ${minutos}m ${segundos}s`;
+        }, 1000);
+    </script>
+</body>
+</html>
